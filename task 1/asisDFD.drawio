@@ -1,0 +1,185 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0">
+  <diagram name="DFD_AsIs_Appointment" id="dfd_asis">
+    <mxGraphModel dx="2514" dy="751" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=18;fontStyle=1" value="DFD As-Is: Регистрация,&amp;nbsp; запись, оплата и лаборатория (с проблемами)" vertex="1">
+          <mxGeometry height="40" width="500" x="300" y="20" as="geometry" />
+        </mxCell>
+        <object placeholders="1" c4Name="Пациент" c4Type="External Person" label="&lt;b&gt;%c4Name%&lt;/b&gt;&lt;br&gt;[%c4Type%]" value="" id="patient">
+          <mxCell parent="1" style="shape=mxgraph.c4.person2;html=1;fillColor=#6C6477;strokeColor=#4D4D4D;fontColor=#ffffff;" vertex="1">
+            <mxGeometry height="100" width="120" x="-100" y="450" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Ресепшен" c4Type="Internal Person" label="&lt;b&gt;%c4Name%&lt;/b&gt;&lt;br&gt;[%c4Type%]" value="" id="reception">
+          <mxCell parent="1" style="shape=mxgraph.c4.person2;html=1;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;" vertex="1">
+            <mxGeometry height="100" width="120" x="-100" y="280" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Врач" c4Type="Internal Person" label="&lt;b&gt;%c4Name%&lt;/b&gt;&lt;br&gt;[%c4Type%]" value="" id="doctor">
+          <mxCell parent="1" style="shape=mxgraph.c4.person2;html=1;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;" vertex="1">
+            <mxGeometry height="100" width="120" x="890" y="280" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Лаборатория" c4Type="External System" label="&lt;b&gt;%c4Name%&lt;/b&gt;&lt;br&gt;[%c4Type%]" value="" id="lab">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#8C8496;strokeColor=#736782;fontColor=#ffffff;" vertex="1">
+            <mxGeometry height="80" width="140" x="790" y="630" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="1. Ввод данных в Excel" c4Type="Process" label="&lt;b&gt;%c4Name%&lt;/b&gt;&lt;br&gt;%c4Type%" value="" id="proc1">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1">
+            <mxGeometry height="60" width="160" x="270" y="300" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="2. Хранение на файловом сервере" c4Type="Data Store" label="&lt;b&gt;%c4Name%&lt;/b&gt;&lt;br&gt;%c4Type%" value="" id="store1">
+          <mxCell parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1">
+            <mxGeometry height="80" width="140" x="600" y="290" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="3. Приём оплаты (кассир)" c4Type="Process" label="&lt;b&gt;%c4Name%&lt;/b&gt;&lt;br&gt;%c4Type%" value="" id="proc2">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1">
+            <mxGeometry height="60" width="160" x="240" y="480" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="4. 1С (файловый режим)" c4Type="Software System" label="&lt;b&gt;%c4Name%&lt;/b&gt;&lt;br&gt;%c4Type%" value="" id="onec">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1061B0;strokeColor=#0D5091;fontColor=#ffffff;" vertex="1">
+            <mxGeometry height="80" width="140" x="620" y="470" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="5. Передача реестра в лабораторию (Excel)" c4Type="Process" label="&lt;b&gt;%c4Name%&lt;/b&gt;&lt;br&gt;%c4Type%" value="" id="proc3">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1">
+            <mxGeometry height="60" width="160" x="-100" y="640" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="6. Общий диск с результатами" c4Type="Data Store" label="&lt;b&gt;%c4Name%&lt;/b&gt;&lt;br&gt;%c4Type%" value="" id="store2">
+          <mxCell parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1">
+            <mxGeometry height="80" width="140" x="350" y="630" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="flow1" edge="1" parent="1" source="reception" style="endArrow=blockThin;html=1;strokeWidth=1;strokeColor=#ff0000;edgeStyle=orthogonalEdgeStyle;" target="proc1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontColor=#ff0000;fontSize=10;" value="ФИО, телефон, дата (без шифрования)" vertex="1">
+          <mxGeometry height="30" width="140" x="70" y="305" as="geometry" />
+        </mxCell>
+        <mxCell id="flow2" edge="1" parent="1" source="proc1" style="endArrow=blockThin;html=1;strokeWidth=1;strokeColor=#ff0000;edgeStyle=orthogonalEdgeStyle;" target="store1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label2" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontColor=#ff0000;fontSize=10;" value="Excel (открытый)" vertex="1">
+          <mxGeometry height="20" width="100" x="440" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="flow3" edge="1" parent="1" source="patient" style="endArrow=blockThin;html=1;strokeWidth=1;strokeColor=#ff0000;edgeStyle=orthogonalEdgeStyle;" target="proc2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="220" y="500" />
+              <mxPoint x="220" y="500" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label3" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontColor=#ff0000;fontSize=10;" value="Наличные/карта (без защиты)" vertex="1">
+          <mxGeometry height="30" width="130" x="60" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="flow4" edge="1" parent="1" source="proc2" style="endArrow=blockThin;html=1;strokeWidth=1;strokeColor=#ff0000;edgeStyle=orthogonalEdgeStyle;" target="onec">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label4" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontColor=#ff0000;fontSize=10;" value="OLE (незащищённый канал)" vertex="1">
+          <mxGeometry height="20" width="120" x="430" y="485" as="geometry" />
+        </mxCell>
+        <mxCell id="flow5" edge="1" parent="1" source="doctor" style="endArrow=blockThin;html=1;strokeWidth=1;strokeColor=#ff0000;edgeStyle=orthogonalEdgeStyle;dashed=1;" target="store1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label5" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontColor=#ff0000;fontSize=10;" value="Чтение Excel (нет аудита)" vertex="1">
+          <mxGeometry height="20" width="140" x="740" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="flow6" edge="1" parent="1" source="proc3" style="endArrow=blockThin;html=1;strokeWidth=1;strokeColor=#ff0000;edgeStyle=orthogonalEdgeStyle;" target="store2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label6" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontColor=#ff0000;fontSize=10;" value="Excel (открытый доступ)" vertex="1">
+          <mxGeometry height="20" width="120" x="150" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="flow7" edge="1" parent="1" source="lab" style="endArrow=blockThin;html=1;strokeWidth=1;strokeColor=#ff0000;edgeStyle=orthogonalEdgeStyle;dashed=1;" target="store2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label7" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontColor=#ff0000;fontSize=10;" value="Результаты (FTP/общий диск)" vertex="1">
+          <mxGeometry height="20" width="140" x="580" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="note1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontColor=#333;fontStyle=1;fontSize=12;" value="⚠️ Проблемы: нет шифрования, нет аудита, OLE устарел, Excel-файлы открыты всем" vertex="1">
+          <mxGeometry height="50" width="400" x="240" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="BAJIuPnUFP3JrBVcGxHW-2" edge="1" parent="1" style="endArrow=blockThin;html=1;strokeWidth=1;strokeColor=#ff0000;edgeStyle=orthogonalEdgeStyle;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="740" y="350" as="sourcePoint" />
+            <mxPoint x="890" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="BAJIuPnUFP3JrBVcGxHW-3" connectable="0" parent="BAJIuPnUFP3JrBVcGxHW-2" style="edgeLabel;html=1;align=center;verticalAlign=top;resizable=0;points=[];fontColor=#ff0000;textShadow=0;fontFamily=Helvetica;fontSize=10;fontStyle=0;labelBackgroundColor=none;" value="Уведомлени&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(255, 0, 0), rgb(255, 144, 144));&quot;&gt;е&lt;/span&gt;&lt;div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.1733" as="geometry">
+            <mxPoint x="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object placeholders="1" c4Name="Пациент" c4Type="External Person" label="&lt;b&gt;%c4Name%&lt;/b&gt;&lt;br&gt;[%c4Type%]" value="" id="BAJIuPnUFP3JrBVcGxHW-5">
+          <mxCell parent="1" style="shape=mxgraph.c4.person2;html=1;fillColor=#6C6477;strokeColor=#4D4D4D;fontColor=#ffffff;" vertex="1">
+            <mxGeometry height="100" width="120" x="-100" y="100" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Ресепшен" c4Type="Internal Person" label="&lt;b&gt;%c4Name%&lt;/b&gt;&lt;br&gt;[%c4Type%]" value="" id="BAJIuPnUFP3JrBVcGxHW-6">
+          <mxCell parent="1" style="shape=mxgraph.c4.person2;html=1;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;" vertex="1">
+            <mxGeometry height="100" width="120" x="130" y="100" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="1. Ввод данных в Excel" c4Type="Process" label="&lt;b&gt;%c4Name%&lt;/b&gt;&lt;br&gt;%c4Type%" value="" id="BAJIuPnUFP3JrBVcGxHW-8">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1">
+            <mxGeometry height="60" width="160" x="480" y="100" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="2. Хранение на файловом сервере" c4Type="Data Store" label="&lt;b&gt;%c4Name%&lt;/b&gt;&lt;br&gt;%c4Type%" value="" id="BAJIuPnUFP3JrBVcGxHW-9">
+          <mxCell parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1">
+            <mxGeometry height="80" width="140" x="860" y="130" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="1. Ввод данных в Excel" c4Type="Process" label="&lt;b&gt;Сканирование договора&lt;/b&gt;" value="" id="BAJIuPnUFP3JrBVcGxHW-10">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1">
+            <mxGeometry height="60" width="160" x="480" y="170" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="BAJIuPnUFP3JrBVcGxHW-12" edge="1" parent="1" style="endArrow=blockThin;html=1;strokeWidth=1;strokeColor=#ff0000;edgeStyle=orthogonalEdgeStyle;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="20" y="169.5" as="sourcePoint" />
+            <mxPoint x="130" y="170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="BAJIuPnUFP3JrBVcGxHW-14" edge="1" parent="1" source="BAJIuPnUFP3JrBVcGxHW-6" style="endArrow=blockThin;html=1;strokeWidth=1;strokeColor=#ff0000;edgeStyle=orthogonalEdgeStyle;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="550" y="150" as="sourcePoint" />
+            <mxPoint x="480" y="151" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="BAJIuPnUFP3JrBVcGxHW-15" edge="1" parent="1" style="endArrow=blockThin;html=1;strokeWidth=1;strokeColor=#ff0000;edgeStyle=orthogonalEdgeStyle;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="240" y="190" as="sourcePoint" />
+            <mxPoint x="480" y="190" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="BAJIuPnUFP3JrBVcGxHW-16" edge="1" parent="1" source="BAJIuPnUFP3JrBVcGxHW-10" style="endArrow=blockThin;html=1;strokeWidth=1;strokeColor=#ff0000;edgeStyle=orthogonalEdgeStyle;entryX=0;entryY=0;entryDx=0;entryDy=52.5;entryPerimeter=0;exitX=1;exitY=0.25;exitDx=0;exitDy=0;" target="BAJIuPnUFP3JrBVcGxHW-9">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="820" y="190" as="sourcePoint" />
+            <mxPoint x="930" y="190.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="BAJIuPnUFP3JrBVcGxHW-17" edge="1" parent="1" source="BAJIuPnUFP3JrBVcGxHW-8" style="endArrow=blockThin;html=1;strokeWidth=1;strokeColor=#ff0000;edgeStyle=orthogonalEdgeStyle;entryX=0;entryY=0;entryDx=0;entryDy=27.5;entryPerimeter=0;exitX=1;exitY=0.75;exitDx=0;exitDy=0;" target="BAJIuPnUFP3JrBVcGxHW-9">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="680" y="160" as="sourcePoint" />
+            <mxPoint x="930" y="160.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="BAJIuPnUFP3JrBVcGxHW-18" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontColor=#ff0000;fontSize=10;" value="Заполнение анкеты" vertex="1">
+          <mxGeometry height="20" width="100" x="20" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="BAJIuPnUFP3JrBVcGxHW-21" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontColor=#ff0000;fontSize=10;" value="Excel (открытый)" vertex="1">
+          <mxGeometry height="20" width="100" x="310" y="120" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
