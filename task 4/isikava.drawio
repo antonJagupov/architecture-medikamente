@@ -1,0 +1,127 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="zf-uC5jsM3Yh5xGrKUpF" name="Ishikawa Migraciya">
+    <mxGraphModel dx="1414" dy="751" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="1800" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="lAlMoYsIZzQFJhvCOKsS-1" edge="1" parent="1" style="endArrow=blockThin;html=1;strokeWidth=4;strokeColor=#333333;startArrow=none;">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="100" y="400" as="sourcePoint" />
+            <mxPoint x="1300" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lAlMoYsIZzQFJhvCOKsS-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d80073;strokeColor=#333;fontColor=#fff;fontSize=16;fontStyle=1;" value="Узкие места при миграции" vertex="1">
+          <mxGeometry height="100" width="200" x="1300" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="lAlMoYsIZzQFJhvCOKsS-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;fontSize=14;" value="Инфраструктура" vertex="1">
+          <mxGeometry height="50" width="150" x="85" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="lAlMoYsIZzQFJhvCOKsS-4" edge="1" parent="1" source="lAlMoYsIZzQFJhvCOKsS-3" style="endArrow=blockThin;html=1;strokeWidth=2;strokeColor=#b85450;startArrow=none;exitX=1;exitY=0.25;exitDx=0;exitDy=0;">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="275" y="250" as="sourcePoint" />
+            <mxPoint x="510" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lAlMoYsIZzQFJhvCOKsS-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=11;" value="Один физический сервер → горизонтальное масштабирование невозможно" vertex="1">
+          <mxGeometry height="50" width="220" x="90" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="lAlMoYsIZzQFJhvCOKsS-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=11;" value="Сетевая пропускная способность при 5x росте трафика" vertex="1">
+          <mxGeometry height="50" width="220" x="30" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="lAlMoYsIZzQFJhvCOKsS-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=11;" value="Устаревшее сетевое оборудование (1 GbE)" vertex="1">
+          <mxGeometry height="50" width="220" x="170" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="lAlMoYsIZzQFJhvCOKsS-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dce6f1;strokeColor=#9673a6;fontStyle=1;fontSize=14;" value="Программное обеспечение" vertex="1">
+          <mxGeometry height="50" width="150" x="450" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="lAlMoYsIZzQFJhvCOKsS-9" edge="1" parent="1" source="lAlMoYsIZzQFJhvCOKsS-8" style="endArrow=blockThin;html=1;strokeWidth=2;strokeColor=#9673a6;startArrow=none;exitX=0.96;exitY=0.96;exitDx=0;exitDy=0;exitPerimeter=0;">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="525" y="250" as="sourcePoint" />
+            <mxPoint x="830" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lAlMoYsIZzQFJhvCOKsS-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" value="1С в файловом режиме → нет масштабирования, OLE устарел" vertex="1">
+          <mxGeometry height="50" width="250" x="350" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="lAlMoYsIZzQFJhvCOKsS-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" value="Отсутствие API у старых систем → интеграция через костыли" vertex="1">
+          <mxGeometry height="50" width="250" x="490" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="lAlMoYsIZzQFJhvCOKsS-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" value="Монолитная логика в Excel-макросах → сложно вынести" vertex="1">
+          <mxGeometry height="50" width="250" x="410" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="lAlMoYsIZzQFJhvCOKsS-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=14;" value="Интеграция" vertex="1">
+          <mxGeometry height="50" width="150" x="850" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="lAlMoYsIZzQFJhvCOKsS-14" edge="1" parent="1" source="lAlMoYsIZzQFJhvCOKsS-13" style="endArrow=blockThin;html=1;strokeWidth=2;strokeColor=#d6b656;startArrow=none;exitX=1;exitY=1;exitDx=0;exitDy=0;">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="775" y="250" as="sourcePoint" />
+            <mxPoint x="1140" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lAlMoYsIZzQFJhvCOKsS-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" value="Лаборатория не готова к API (только файловый обмен)" vertex="1">
+          <mxGeometry height="50" width="250" x="700" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="lAlMoYsIZzQFJhvCOKsS-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" value="Необходимость одновременной работы старой и новой систем" vertex="1">
+          <mxGeometry height="50" width="250" x="770" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="lAlMoYsIZzQFJhvCOKsS-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" value="Отсутствие единого стандарта данных (Excel, JPG, PDF)" vertex="1">
+          <mxGeometry height="50" width="250" x="820" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="lAlMoYsIZzQFJhvCOKsS-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=14;" value="Данные" vertex="1">
+          <mxGeometry height="50" width="150" x="930" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="lAlMoYsIZzQFJhvCOKsS-19" edge="1" parent="1" source="lAlMoYsIZzQFJhvCOKsS-18" style="endArrow=blockThin;html=1;strokeWidth=2;strokeColor=#82b366;startArrow=none;exitX=0.44;exitY=-0.02;exitDx=0;exitDy=0;exitPerimeter=0;">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="1060" y="360" as="sourcePoint" />
+            <mxPoint x="1140" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lAlMoYsIZzQFJhvCOKsS-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="Исторические данные в Excel (200+ файлов, неструктурированы)" vertex="1">
+          <mxGeometry height="50" width="250" x="700" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="lAlMoYsIZzQFJhvCOKsS-21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="Нет ссылочной целостности, дублирование" vertex="1">
+          <mxGeometry height="50" width="250" x="770" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="lAlMoYsIZzQFJhvCOKsS-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="Объём данных вырастет в 5 раз → время миграции" vertex="1">
+          <mxGeometry height="50" width="250" x="820" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="lAlMoYsIZzQFJhvCOKsS-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;fontSize=14;" value="Персонал" vertex="1">
+          <mxGeometry height="50" width="150" x="85" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="lAlMoYsIZzQFJhvCOKsS-24" edge="1" parent="1" source="lAlMoYsIZzQFJhvCOKsS-23" style="endArrow=blockThin;html=1;strokeWidth=2;strokeColor=#b85450;startArrow=none;exitX=1;exitY=0;exitDx=0;exitDy=0;">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="525" y="520" as="sourcePoint" />
+            <mxPoint x="510" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lAlMoYsIZzQFJhvCOKsS-25" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=11;" value="IT-отдел из 3 человек → недостаточно для микросервисов" vertex="1">
+          <mxGeometry height="50" width="250" x="140" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="lAlMoYsIZzQFJhvCOKsS-26" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=11;" value="Нет опыта работы с Kubernetes, микросервисами" vertex="1">
+          <mxGeometry height="50" width="250" x="70" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="lAlMoYsIZzQFJhvCOKsS-27" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=11;" value="Сотрудники ресепшена и врачи не обучены новому порталу" vertex="1">
+          <mxGeometry height="50" width="250" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="lAlMoYsIZzQFJhvCOKsS-28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dce6f1;strokeColor=#9673a6;fontStyle=1;fontSize=14;" value="Процессы" vertex="1">
+          <mxGeometry height="50" width="150" x="450" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="lAlMoYsIZzQFJhvCOKsS-29" edge="1" parent="1" source="lAlMoYsIZzQFJhvCOKsS-28" style="endArrow=blockThin;html=1;strokeWidth=2;strokeColor=#9673a6;startArrow=none;exitX=1;exitY=0.25;exitDx=0;exitDy=0;">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="775" y="520" as="sourcePoint" />
+            <mxPoint x="830" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lAlMoYsIZzQFJhvCOKsS-30" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" value="Отсутствие CI/CD для миграции и развёртывания" vertex="1">
+          <mxGeometry height="50" width="250" x="490" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="lAlMoYsIZzQFJhvCOKsS-31" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" value="Нет мониторинга и алертинга (слепая миграция)" vertex="1">
+          <mxGeometry height="50" width="250" x="410" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="lAlMoYsIZzQFJhvCOKsS-32" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" value="Бизнес-процессы не пересмотрены под API-модель" vertex="1">
+          <mxGeometry height="50" width="250" x="350" y="640" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
